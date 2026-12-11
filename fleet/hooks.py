@@ -44,6 +44,7 @@ app_license = "GPL v3"
 
 # before_install = "fleet.install.before_install"
 # after_install = "fleet.install.after_install"
+after_migrate = "fleet.setup.after_migrate"
 
 # Desk Notifications
 # ------------------
